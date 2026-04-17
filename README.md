@@ -179,11 +179,12 @@ GET /dashboard
 
 ## 🎥 Demo
 
-* Use Postman or browser-based frontend
-* Screenshots / Loom video can be added here
+<img width="596" height="723" alt="image" src="https://github.com/user-attachments/assets/51edf503-8c7a-453a-97a8-ad76adccfae2" />
+<img width="769" height="905" alt="image" src="https://github.com/user-attachments/assets/22ac39af-25ad-413b-af77-dbea283db4b2" />
+
 
 ---
 
 ## 👨‍💻 Author
 
-Your Name
+Ashok Raj A
